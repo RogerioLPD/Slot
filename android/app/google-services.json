@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822482618406",
+    "project_id": "ywyslot",
+    "storage_bucket": "ywyslot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822482618406:android:b645d36e28584847893ee7",
+        "android_client_info": {
+          "package_name": "com.example.slot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvCRdJv2MgBCdHJnJJaCiO_CT3_yqsIXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

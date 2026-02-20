@@ -1,0 +1,77 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ywyslot",
+          "appId": "1:822482618406:android:b645d36e28584847893ee7",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "ywyslot",
+          "appId": "1:822482618406:ios:b7229a57f74467b5893ee7",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "ywyslot",
+          "appId": "1:822482618406:ios:b7229a57f74467b5893ee7",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ywyslot",
+          "configurations": {
+            "android": "1:822482618406:android:b645d36e28584847893ee7",
+            "ios": "1:822482618406:ios:b7229a57f74467b5893ee7",
+            "macos": "1:822482618406:ios:b7229a57f74467b5893ee7",
+            "web": "1:822482618406:web:dc976b7e5010fd0f893ee7",
+            "windows": "1:822482618406:web:f15acd022d426e03893ee7"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "source": "functions"
+    }
+  ],
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}
